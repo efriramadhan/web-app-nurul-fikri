@@ -49,3 +49,41 @@ body {
   color: var(--nf-ink);
   background: var(--nf-white);
 }
+
+.container {
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--sp-24);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--sp-16) var(--sp-24);
+  border-radius: var(--radius);
+  font-size: var(--fs-14);
+  font-weight: 600;
+  text-decoration: none;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+.btn--primary {
+  background: var(--nf-blue);
+  color: var(--nf-white);
+}
+.btn--primary:hover {
+  background: #0f2b7a;
+}
+.btn--outline {
+  background: transparent;
+  color: var(--nf-blue);
+  border-color: var(--nf-blue);
+}
+.btn--outline:hover {
+  background: var(--nf-pale);
+}
+.btn--on-blue {
+  background: var(--nf-white);
+  color: var(--nf-blue);
+}

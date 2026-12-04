@@ -1,0 +1,51 @@
+@import url("https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&display=swap");
+
+:root {
+  --nf-blue: #133699;
+  --nf-ink: #142c38;
+  --nf-muted: #5e6e79;
+  --nf-teal: #06384b;
+  --nf-pale: #eef3ff;
+  --nf-light: #f4f7f9;
+  --nf-line: #dfe5e9;
+  --nf-white: #ffffff;
+
+  --fs-12: 12px;
+  --fs-14: 14px;
+  --fs-16: 16px;
+  --fs-18: 18px;
+  --fs-22: 22px;
+  --fs-28: 28px;
+  --fs-34: 34px;
+  --fs-52: 52px;
+
+  --lh-tight: 1.2;
+  --lh-snug: 1.45;
+  --lh-normal: 1.55;
+
+  --sp-4: 4px;
+  --sp-8: 8px;
+  --sp-16: 16px;
+  --sp-24: 24px;
+  --sp-32: 32px;
+  --sp-48: 48px;
+  --sp-64: 64px;
+  --sp-80: 80px;
+
+  --container: 1240px;
+  --radius: 12px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Rubik", system-ui, sans-serif;
+  font-size: var(--fs-16);
+  line-height: var(--lh-normal);
+  color: var(--nf-ink);
+  background: var(--nf-white);
+}

@@ -39,6 +39,13 @@
   font-size: var(--fs-12);
 }
 
+@media (max-width: 1024px) {
+  .trust__inner {
+    grid-template-columns: 1fr;
+    gap: var(--sp-32);
+  }
+}
+
 @media (max-width: 768px) {
   .trust__inner {
     grid-template-columns: 1fr;

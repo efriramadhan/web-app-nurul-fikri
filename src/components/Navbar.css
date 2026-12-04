@@ -1,9 +1,9 @@
 .navbar {
-  background: var(--nf-white);
-  border-bottom: 1px solid var(--nf-line);
   position: sticky;
   top: 0;
   z-index: 10;
+  background: var(--nf-white);
+  border-bottom: 1px solid var(--nf-line);
 }
 
 .navbar__inner {
@@ -17,7 +17,6 @@
 
 .navbar__logo img {
   height: 48px;
-  display: block;
 }
 
 .navbar__menu {
@@ -27,9 +26,13 @@
 
 .navbar__menu a {
   color: var(--nf-ink);
-  text-decoration: none;
   font-size: var(--fs-14);
   font-weight: 500;
+  text-decoration: none;
+}
+
+.navbar__menu a:hover {
+  color: var(--nf-blue);
 }
 
 .navbar__menu a.active {
@@ -37,14 +40,88 @@
   font-weight: 600;
 }
 
+.navbar__burger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.navbar__burger span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--nf-ink);
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.navbar__burger[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.navbar__burger[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.navbar__burger[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.navbar__mobile {
+  display: none;
+  flex-direction: column;
+  padding: var(--sp-8) var(--sp-24) var(--sp-24);
+  background: var(--nf-white);
+  border-top: 1px solid var(--nf-line);
+  box-shadow: 0 8px 16px rgba(20, 44, 56, 0.06);
+}
+
+.navbar__mobile a:not(.btn) {
+  padding: var(--sp-16) 0;
+  border-bottom: 1px solid var(--nf-line);
+  color: var(--nf-ink);
+  font-size: var(--fs-16);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.navbar__mobile a:not(.btn).active {
+  color: var(--nf-blue);
+  font-weight: 600;
+}
+
+.navbar__mobile .btn {
+  width: 100%;
+  margin-top: var(--sp-24);
+}
+
+@media (max-width: 900px) {
+  .navbar__menu,
+  .navbar__cta {
+    display: none;
+  }
+
+  .navbar__burger,
+  .navbar__mobile {
+    display: flex;
+  }
+}
+
 @media (max-width: 768px) {
   .navbar__inner {
     padding-top: var(--sp-16);
     padding-bottom: var(--sp-16);
   }
-  .navbar__menu {
-    display: none;
-  }
+
   .navbar__logo img {
     height: 36px;
   }

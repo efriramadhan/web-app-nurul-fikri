@@ -77,6 +77,16 @@
   border-radius: 0 0 var(--radius) var(--radius);
 }
 
+@media (max-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: var(--sp-32);
+  }
+  .hero__title {
+    font-size: var(--fs-34);
+  }
+}
+
 @media (max-width: 768px) {
   .hero {
     padding: var(--sp-48) 0;

@@ -1,0 +1,74 @@
+.testi {
+  padding: var(--sp-64) 0;
+}
+
+.testi__eyebrow {
+  color: var(--nf-blue);
+  font-size: var(--fs-12);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: var(--sp-16);
+}
+
+.testi__title {
+  font-size: var(--fs-34);
+  line-height: var(--lh-tight);
+  color: var(--nf-ink);
+  margin-bottom: var(--sp-32);
+}
+
+.testi__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--sp-24);
+}
+
+.testi__card {
+  background: var(--nf-light);
+  border-radius: var(--radius);
+  padding: var(--sp-24);
+  margin: 0;
+}
+
+.testi__quote {
+  font-size: var(--fs-18);
+  color: var(--nf-ink);
+  margin-bottom: var(--sp-24);
+}
+
+.testi__person {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-16);
+}
+.testi__person img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.testi__name {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--nf-ink);
+}
+.testi__detail {
+  font-size: var(--fs-12);
+  color: var(--nf-muted);
+}
+.testi__source {
+  font-size: var(--fs-12);
+  color: var(--nf-muted);
+  margin-top: var(--sp-24);
+}
+
+@media (max-width: 768px) {
+  .testi__grid {
+    grid-template-columns: 1fr;
+  }
+  .testi__title {
+    font-size: var(--fs-28);
+  }
+}

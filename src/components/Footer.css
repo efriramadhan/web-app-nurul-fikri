@@ -2,7 +2,6 @@
   background: var(--nf-teal);
   color: var(--nf-white);
   padding: var(--sp-64) 0 var(--sp-32);
-  margin-top: var(--sp-80);
 }
 
 .footer__grid {

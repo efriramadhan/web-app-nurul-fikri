@@ -1,0 +1,38 @@
+.card {
+  background: var(--nf-white);
+  border: 1px solid var(--nf-line);
+  border-radius: var(--radius);
+  padding: var(--sp-24);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+  transition:
+    border-color 0.15s ease,
+    box-shadow 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--nf-blue);
+  box-shadow: 0 4px 16px rgba(19, 54, 153, 0.08);
+}
+
+.card__level {
+  font-size: var(--fs-12);
+  color: var(--nf-muted);
+}
+.card__name {
+  font-size: var(--fs-28);
+  color: var(--nf-ink);
+}
+.card__summary {
+  font-size: var(--fs-14);
+  color: var(--nf-muted);
+  flex: 1;
+  margin-bottom: var(--sp-16);
+}
+.card__link {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--nf-blue);
+  text-decoration: none;
+}

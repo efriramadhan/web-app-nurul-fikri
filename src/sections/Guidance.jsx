@@ -5,10 +5,10 @@ export default function Guidance() {
     <section className="guidance">
       <div className="container guidance__inner">
         <div>
-          <h2 className="guidance__title">Masih ragu memilih program?</h2>
+          <h2 className="guidance__title">Belum yakin pilih yang mana?</h2>
           <p className="guidance__sub">
-            Konsultasikan dulu kebutuhan belajarmu. Tim NF membantu memilih
-            jenjang dan jadwal yang pas.
+            Kenali kebutuhan belajarmu. Tim NF siap membantu memilih program dan
+            lokasi.
           </p>
         </div>
         <a
@@ -16,7 +16,7 @@ export default function Guidance() {
           className="btn btn--outline"
           target="_blank"
           rel="noreferrer">
-          Hubungi Kami
+          Konsultasi Program
         </a>
       </div>
     </section>

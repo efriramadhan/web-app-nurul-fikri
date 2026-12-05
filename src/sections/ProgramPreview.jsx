@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { programs } from "../data/programs";
+import { featured } from "../data/programs";
 import ProgramCard from "../components/ProgramCard";
 import "./ProgramPreview.css";
 
@@ -21,7 +21,7 @@ export default function ProgramPreview() {
         </div>
 
         <div className="preview__grid">
-          {programs.map((p) => (
+          {featured.map((p) => (
             <ProgramCard key={p.slug} program={p} />
           ))}
         </div>

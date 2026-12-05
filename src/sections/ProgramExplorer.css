@@ -1,0 +1,116 @@
+.explorer {
+  padding: var(--sp-48) 0 var(--sp-64);
+}
+
+.explorer__controls {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-24);
+  margin-bottom: var(--sp-24);
+}
+
+.explorer__search {
+  width: 360px;
+  max-width: 100%;
+  padding: var(--sp-16);
+  border: 1px solid var(--nf-line);
+  border-radius: var(--radius);
+  background: var(--nf-white);
+  color: var(--nf-ink);
+  font-family: inherit;
+  font-size: var(--fs-14);
+}
+
+.explorer__search:focus {
+  outline: 2px solid var(--nf-blue);
+  outline-offset: 1px;
+  border-color: var(--nf-blue);
+}
+
+.explorer__chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--sp-8);
+}
+
+.chip {
+  padding: var(--sp-8) var(--sp-16);
+  border: 1px solid var(--nf-line);
+  border-radius: var(--radius);
+  background: var(--nf-white);
+  color: var(--nf-ink);
+  font-family: inherit;
+  font-size: var(--fs-14);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.chip:hover {
+  border-color: var(--nf-blue);
+}
+
+.chip.is-active {
+  border-color: var(--nf-blue);
+  background: var(--nf-blue);
+  color: var(--nf-white);
+}
+
+.explorer__meta {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-16);
+  margin-bottom: var(--sp-24);
+}
+
+.explorer__count {
+  color: var(--nf-blue);
+  font-size: var(--fs-14);
+  font-weight: 600;
+}
+.explorer__group {
+  color: var(--nf-muted);
+  font-size: var(--fs-14);
+}
+
+.explorer__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-24);
+}
+
+.explorer__empty {
+  padding: var(--sp-48);
+  border-radius: var(--radius);
+  background: var(--nf-light);
+  color: var(--nf-muted);
+  font-size: var(--fs-16);
+  text-align: center;
+}
+
+.explorer__note {
+  margin-top: var(--sp-24);
+  color: var(--nf-muted);
+  font-size: var(--fs-12);
+}
+
+@media (max-width: 1024px) {
+  .explorer__controls {
+    flex-direction: column;
+  }
+  .explorer__search {
+    width: 100%;
+  }
+  .explorer__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .explorer__grid {
+    grid-template-columns: 1fr;
+  }
+  .explorer__meta {
+    flex-direction: column;
+    gap: var(--sp-4);
+  }
+}

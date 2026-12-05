@@ -1,0 +1,17 @@
+.notfound {
+  display: grid;
+  justify-items: start;
+  gap: var(--sp-16);
+  padding-top: var(--sp-80);
+  padding-bottom: var(--sp-80);
+}
+
+.notfound h1 {
+  color: var(--nf-ink);
+  font-size: var(--fs-34);
+}
+.notfound p {
+  margin-bottom: var(--sp-16);
+  color: var(--nf-muted);
+  font-size: var(--fs-16);
+}

@@ -1,0 +1,83 @@
+.phero {
+  background: var(--nf-blue);
+  color: var(--nf-white);
+  padding: var(--sp-48) 0 var(--sp-64);
+}
+
+.phero__inner {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: var(--sp-64);
+  align-items: center;
+}
+
+.phero__crumb {
+  margin-bottom: var(--sp-32);
+  font-size: var(--fs-12);
+  opacity: 0.8;
+}
+.phero__crumb a {
+  color: var(--nf-white);
+  text-decoration: none;
+}
+.phero__crumb a:hover {
+  text-decoration: underline;
+}
+.phero__sep {
+  margin: 0 var(--sp-8);
+}
+
+.phero__eyebrow {
+  margin-bottom: var(--sp-16);
+  font-size: var(--fs-12);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.phero__title {
+  margin-bottom: var(--sp-24);
+  font-size: var(--fs-52);
+  line-height: var(--lh-tight);
+}
+.phero__lead {
+  margin-bottom: var(--sp-16);
+  font-size: var(--fs-18);
+  font-weight: 600;
+  max-width: 48ch;
+}
+.phero__desc {
+  margin-bottom: var(--sp-32);
+  font-size: var(--fs-16);
+  opacity: 0.85;
+  max-width: 52ch;
+}
+.phero__tags {
+  margin-top: var(--sp-24);
+  font-size: var(--fs-12);
+  opacity: 0.8;
+}
+
+.phero__img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+@media (max-width: 1024px) {
+  .phero__inner {
+    grid-template-columns: 1fr;
+    gap: var(--sp-32);
+  }
+  .phero__title {
+    font-size: var(--fs-34);
+  }
+}
+
+@media (max-width: 768px) {
+  .phero__img {
+    height: 220px;
+  }
+}

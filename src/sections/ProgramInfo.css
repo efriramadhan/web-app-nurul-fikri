@@ -1,0 +1,114 @@
+.pinfo {
+  padding: var(--sp-64) 0;
+}
+
+.pinfo__heading {
+  margin-bottom: var(--sp-48);
+  color: var(--nf-ink);
+  font-size: var(--fs-34);
+  line-height: var(--lh-tight);
+}
+
+.pinfo__points {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--sp-32);
+  margin-bottom: var(--sp-48);
+}
+
+.pinfo__no {
+  display: block;
+  margin-bottom: var(--sp-8);
+  color: var(--nf-blue);
+  font-size: var(--fs-12);
+  font-weight: 700;
+}
+
+.pinfo__points h3 {
+  margin-bottom: var(--sp-8);
+  color: var(--nf-ink);
+  font-size: var(--fs-16);
+}
+.pinfo__points p {
+  color: var(--nf-muted);
+  font-size: var(--fs-14);
+}
+
+.pinfo__panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--sp-48);
+  padding: var(--sp-32);
+  border-radius: var(--radius);
+  background: var(--nf-light);
+}
+
+.pinfo__panelTitle {
+  margin-bottom: var(--sp-16);
+  color: var(--nf-ink);
+  font-size: var(--fs-22);
+}
+
+.pinfo__check {
+  list-style: none;
+  display: grid;
+  gap: var(--sp-8);
+}
+
+.pinfo__check li {
+  position: relative;
+  padding-left: var(--sp-24);
+  color: var(--nf-ink);
+  font-size: var(--fs-14);
+}
+
+.pinfo__check li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--nf-blue);
+  font-weight: 700;
+}
+
+.pinfo__schedLabel {
+  margin-bottom: var(--sp-8);
+  color: var(--nf-blue);
+  font-size: var(--fs-12);
+  font-weight: 600;
+}
+
+.pinfo__sched {
+  list-style: none;
+  display: grid;
+  gap: var(--sp-4);
+  margin-bottom: var(--sp-16);
+}
+.pinfo__sched li {
+  color: var(--nf-ink);
+  font-size: var(--fs-14);
+}
+
+.pinfo__schedNote {
+  color: var(--nf-muted);
+  font-size: var(--fs-12);
+}
+.pinfo__note {
+  margin-top: var(--sp-32);
+  color: var(--nf-muted);
+  font-size: var(--fs-12);
+}
+
+@media (max-width: 1024px) {
+  .pinfo__points {
+    grid-template-columns: 1fr;
+    gap: var(--sp-24);
+  }
+  .pinfo__panel {
+    grid-template-columns: 1fr;
+    gap: var(--sp-32);
+  }
+  .pinfo__heading {
+    font-size: var(--fs-28);
+  }
+}

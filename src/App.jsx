@@ -5,6 +5,7 @@ import Home from "./pages/Home";
 import Programs from "./pages/Programs";
 import ScrollToTop from "./components/ScrollToTop";
 import ProgramDetail from "./pages/ProgramDetail";
+import NotFound from "./pages/NotFound";
 
 export default function App() {
   return (
@@ -16,6 +17,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/program" element={<Programs />} />
           <Route path="/program/:slug" element={<ProgramDetail />} />
+          <Route path="*" element={<NotFound />} />
         </Routes>
       </main>
       <Footer />

@@ -22,7 +22,7 @@ export default function Navbar() {
           <NavLink to="/" end>
             Beranda
           </NavLink>
-          <NavLink to="/daftar">Program Belajar</NavLink>
+          <NavLink to="/program">Program Belajar</NavLink>
         </nav>
 
         <Link to="/program" className="btn btn--primary navbar__cta">

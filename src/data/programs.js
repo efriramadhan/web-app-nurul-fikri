@@ -169,3 +169,10 @@ export const featured = [
     { slug: 'sma-12', level: 'Kelas 10–12', name: 'SMA', summary: 'Kuasai materi sekolah dan siapkan langkah ke PTN.' },
     { slug: 'gap-year', level: 'Alumni SMA', name: 'Gap Year', summary: 'Fokuskan persiapan untuk kampus tujuanmu.' },
 ]
+
+export const jenjangOptions = ['SD', 'SMP', 'SMA', 'Alumni SMA']
+
+export const lokasiOptions = [
+    'Depok', 'Jakarta Selatan', 'Jakarta Timur',
+    'Bekasi', 'Tangerang', 'Bogor',
+]

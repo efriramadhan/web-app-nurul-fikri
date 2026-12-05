@@ -3,6 +3,7 @@ import { programs } from "../data/programs";
 import ProgramHero from "../sections/ProgramHero";
 import ProgramInfo from "../sections/ProgramInfo";
 import "./ProgramDetail.css";
+import RegisterSection from "../sections/RegisterSection";
 
 export default function ProgramDetail() {
   const { slug } = useParams();
@@ -24,6 +25,7 @@ export default function ProgramDetail() {
     <>
       <ProgramHero program={program} />
       <ProgramInfo program={program} />
+      <RegisterSection program={program} key={program.slug} />
     </>
   );
 }

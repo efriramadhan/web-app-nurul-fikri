@@ -1,34 +1,35 @@
-.intro {
+.pageHeader {
   background: var(--nf-pale);
   padding: var(--sp-64) 0;
 }
 
-.intro__eyebrow {
+.pageHeader__eyebrow {
+  margin-bottom: var(--sp-16);
   color: var(--nf-blue);
   font-size: var(--fs-12);
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin-bottom: var(--sp-16);
 }
 
-.intro__title {
+.pageHeader__title {
+  margin-bottom: var(--sp-24);
+  color: var(--nf-ink);
   font-size: var(--fs-52);
   line-height: var(--lh-tight);
-  color: var(--nf-ink);
-  margin-bottom: var(--sp-24);
 }
-.intro__lead {
-  font-size: var(--fs-18);
-  color: var(--nf-muted);
+
+.pageHeader__lead {
   max-width: 60ch;
+  color: var(--nf-muted);
+  font-size: var(--fs-18);
 }
 
 @media (max-width: 768px) {
-  .intro {
+  .pageHeader {
     padding: var(--sp-48) 0;
   }
-  .intro__title {
+  .pageHeader__title {
     font-size: var(--fs-34);
   }
 }

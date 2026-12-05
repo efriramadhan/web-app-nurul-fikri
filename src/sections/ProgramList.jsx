@@ -21,7 +21,7 @@ export default function ProgramList() {
               </ul>
             </div>
 
-            <Link to="/program" className="btn btn--primary plan__cta">
+            <Link to="/daftar" className="btn btn--primary plan__cta">
               Daftar Sekarang
             </Link>
           </article>

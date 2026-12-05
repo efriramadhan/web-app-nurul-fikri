@@ -22,10 +22,10 @@ export default function Navbar() {
           <NavLink to="/" end>
             Beranda
           </NavLink>
-          <NavLink to="/program">Program Belajar</NavLink>
+          <NavLink to="/daftar">Program Belajar</NavLink>
         </nav>
 
-        <Link to="/program" className="btn btn--primary navbar__cta">
+        <Link to="/daftar" className="btn btn--primary navbar__cta">
           Daftar Sekarang
         </Link>
 
@@ -46,8 +46,8 @@ export default function Navbar() {
           <NavLink to="/" end>
             Beranda
           </NavLink>
-          <NavLink to="/program">Program Belajar</NavLink>
-          <Link to="/program" className="btn btn--primary">
+          <NavLink to="/daftar">Program Belajar</NavLink>
+          <Link to="/daftar" className="btn btn--primary">
             Daftar Sekarang
           </Link>
         </div>
